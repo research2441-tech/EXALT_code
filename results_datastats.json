@@ -1,0 +1,201 @@
+{
+ "cic": {
+  "summary": [
+   {
+    "split": "train",
+    "segments": 21230,
+    "flows": 238965,
+    "Benign": 110818,
+    "PortScan": 65282,
+    "DoS": 48033,
+    "DDoS": 10845,
+    "EXCLUDED": 1980,
+    "BruteForce": 1560,
+    "Botnet": 374,
+    "WebAttack": 54,
+    "Infiltration": 19
+   },
+   {
+    "split": "val",
+    "segments": 3633,
+    "flows": 37425,
+    "Benign": 20415,
+    "PortScan": 2504,
+    "DoS": 5818,
+    "DDoS": 7907,
+    "EXCLUDED": 393,
+    "BruteForce": 340,
+    "Botnet": 30,
+    "WebAttack": 15,
+    "Infiltration": 3
+   },
+   {
+    "split": "cal",
+    "segments": 4020,
+    "flows": 44968,
+    "Benign": 23324,
+    "PortScan": 9157,
+    "DoS": 3055,
+    "DDoS": 8578,
+    "EXCLUDED": 561,
+    "BruteForce": 182,
+    "Botnet": 89,
+    "WebAttack": 18,
+    "Infiltration": 4
+   },
+   {
+    "split": "test",
+    "segments": 6641,
+    "flows": 52910,
+    "Benign": 39817,
+    "PortScan": 3363,
+    "DoS": 2112,
+    "DDoS": 5419,
+    "EXCLUDED": 1056,
+    "BruteForce": 873,
+    "Botnet": 243,
+    "WebAttack": 17,
+    "Infiltration": 10
+   }
+  ],
+  "D": 80,
+  "S": 35524,
+  "flows": 374268,
+  "dt_q": [
+   0.0,
+   0.0,
+   0.0,
+   0.10000000149011612,
+   10.100000381469727,
+   64908.503476563135
+  ],
+  "frac_zero": 0.7267973751429457,
+  "frac_sub1": 0.8546041873737535,
+  "frac_gt60": 0.08306080135090363,
+  "seg_len_mean": 10.535637878617273,
+  "n_blocks": 492,
+  "blocks_split": {
+   "0": 289,
+   "1": 51,
+   "2": 52,
+   "3": 100
+  },
+  "n_pairs": 15511,
+  "raw_counts": {
+   "Benign": 1580236,
+   "PortScan": 227294,
+   "DoS": 170441,
+   "DDoS": 94811,
+   "EXCLUDED": 11663,
+   "BruteForce": 6933,
+   "Botnet": 736,
+   "WebAttack": 104,
+   "Infiltration": 36
+  },
+  "raw_n": 2092254,
+  "raw_pairs": 61878,
+  "span_h": 104.11177777777779
+ },
+ "unsw": {
+  "summary": [
+   {
+    "split": "train",
+    "segments": 11848,
+    "flows": 294621,
+    "Benign": 164417,
+    "Generic": 71712,
+    "Exploits": 24802,
+    "DoS": 11583,
+    "Fuzzers": 10422,
+    "Reconnaissance": 6780,
+    "Analysis": 2098,
+    "Backdoor": 1804,
+    "Shellcode": 894,
+    "Worms": 109
+   },
+   {
+    "split": "val",
+    "segments": 1817,
+    "flows": 44582,
+    "Benign": 27512,
+    "Generic": 11423,
+    "Exploits": 2399,
+    "DoS": 494,
+    "Fuzzers": 1553,
+    "Reconnaissance": 927,
+    "Analysis": 29,
+    "Backdoor": 73,
+    "Shellcode": 156,
+    "Worms": 16
+   },
+   {
+    "split": "cal",
+    "segments": 1904,
+    "flows": 46261,
+    "Benign": 28176,
+    "Generic": 12375,
+    "Exploits": 2509,
+    "DoS": 510,
+    "Fuzzers": 1416,
+    "Reconnaissance": 916,
+    "Analysis": 106,
+    "Backdoor": 90,
+    "Shellcode": 147,
+    "Worms": 16
+   },
+   {
+    "split": "test",
+    "segments": 4579,
+    "flows": 117535,
+    "Benign": 66224,
+    "Generic": 36025,
+    "Exploits": 6461,
+    "DoS": 2523,
+    "Fuzzers": 3208,
+    "Reconnaissance": 1941,
+    "Analysis": 444,
+    "Backdoor": 362,
+    "Shellcode": 314,
+    "Worms": 33
+   }
+  ],
+  "D": 55,
+  "S": 20148,
+  "flows": 502999,
+  "dt_q": [
+   0.0,
+   0.0,
+   0.0,
+   2.0,
+   9.0,
+   77.0
+  ],
+  "frac_zero": 0.6418442183781677,
+  "frac_sub1": 0.6418442183781677,
+  "frac_gt60": 0.014727663474480068,
+  "seg_len_mean": 24.96520746476077,
+  "n_blocks": 291,
+  "blocks_split": {
+   "0": 173,
+   "1": 29,
+   "2": 30,
+   "3": 59
+  },
+  "n_pairs": 157,
+  "raw_counts": {
+   "Benign": 2218764,
+   "Generic": 215481,
+   "Exploits": 44525,
+   "Fuzzers": 24246,
+   "DoS": 16353,
+   "Reconnaissance": 13987,
+   "Analysis": 2677,
+   "Backdoor": 2329,
+   "Shellcode": 1511,
+   "Worms": 174
+  },
+  "raw_n": 2540047,
+  "raw_pairs": 171,
+  "span_h": 648.5252777777778
+ }
+}
